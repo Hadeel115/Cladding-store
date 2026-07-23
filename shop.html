@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="stylesheet/style.css">
+    <title>Cladding | Shoping</title>
+</head>
+<body>
+   <!--navbar-->
+        <nav class="navbar">
+            <div class="logo">
+              <a href="index.html">
+                <i class="fa-solid fa-shirt logo-icon">Cladding</i>
+              </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li class="dropdown">
+        <a href="shop.html" class="dropdown-toggle">Shopping <i class="fa-solid fa-chevron-down"></i></a>
+        <ul class="dropdown-menu">
+            <li><a href="shop.html?cat=men">Men's Fashion</a></li>
+            <li><a href="shop.html?cat=women">Women's Fashion</a></li>
+            <li><a href="shop.html?cat=kids">Kids' Wear</a></li>
+        </ul>
+    </li>
+                <li><a href="product.html">Products</a></li>
+                <li><a href="about.html">About Us</a></li>
+                 <li class="cart-li">
+            <a href="#" class="cart-icon-link">
+                <i class="fa-solid fa-bag-shopping"></i> 
+                <span class="cart-count">0</span>
+            </a>
+        </li>
+            </ul>
+        </nav>
+
+    <header class="animated-title-wrapper">
+        <h1 class="animated-title">Our Collections</h1>
+        <p class="shop-subtitle">Find the perfect outfit for every member of the family</p>
+    </header>
+
+    <!--الحاوية الرئيسية للمحل-->
+    <main class="shop-container">
+        
+        <!--العمود الجانبي -->
+        <aside class="filter-sidebar">
+            <div class="filter-group">
+                <h3>Categories</h3>
+                <ul>
+                    <li><a href="#" class="filter-link active">All Clothing</a></li>
+                    <li><a href="#" class="filter-link">Men's Fashion</a></li>
+                    <li><a href="#" class="filter-link">Women's Fashion</a></li>
+                    <li><a href="#" class="filter-link">Kids' Wear</a></li>
+                </ul>
+            </div>
+
+            <div class="filter-group">
+                <h3>Product Type</h3>
+                <ul>
+                    <li><label><input type="checkbox"> Jackets & Coats</label></li>
+                    <li><label><input type="checkbox"> T-Shirts & Tops</label></li>
+                    <li><label><input type="checkbox"> Pants & Jeans</label></li>
+                    <li><label><input type="checkbox"> Dresses</label></li>
+                </ul>
+            </div>
+            <div class="filter-group">
+                <h3>Price Range</h3>
+                <div class="price-inputs">
+                    <input type="number" placeholder="Min">
+                    <span>-</span>
+                    <input type="number" placeholder="Max">
+                </div>
+            </div>
+        </aside>
+        <!--سيكشن المنتجات-->
+        <section class="products-grid-container">
+            <div class="products-grid">
+                <!--مثال 1-->
+                <div class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="images/Die ultimativen Lederjacken Must-Haves für jeden Kleiderschrank.jpg" alt="Classic Leather Jacket">
+                        <button class="add-to-cart-btn"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-details">
+                        <h4 class="product-name">Classic Leather Jacket</h4>
+                        <p class="product-category">Men's Fashion</p>
+                        <p class="product-price">$120.00</p>
+                    </div>
+                </div>
+                <!--مثال 2-->
+                <div class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="images/Brown Midi Outfit🤎🤍.jpg" alt="Elegant Summer Dress">
+                        <button class="add-to-cart-btn"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-details">
+                        <h4 class="product-name">Elegant Summer Dress</h4>
+                        <p class="product-category">Women's Fashion</p>
+                        <p class="product-price">$85.00</p>
+                    </div>
+                </div>
+
+                <!--مثال 3-->
+                <div class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="images/Urban Denim Kids Dungaree.jpg" alt="Kids Denim Overalls">
+                        <button class="add-to-cart-btn"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-details">
+                        <h4 class="product-name">Kids Denim Overalls</h4>
+                        <p class="product-category">Kids' Wear</p>
+                        <p class="product-price">$45.00</p>
+                    </div>
+                </div>
+
+                <!--مثال 4-->
+                <div class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="images/Luxury Maroon Hoodie - TIN BROTHER Gold Logo Embroidery - Oversized Fit.jpg" alt="Minimalist Hoodie">
+                        <button class="add-to-cart-btn"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-details">
+                        <h4 class="product-name">Minimalist Cozy Hoodie</h4>
+                        <p class="product-category">Men & Women</p>
+                        <p class="product-price">$65.00</p>
+                    </div>
+                </div>
+                     <!--مثال 5-->
+                     <div class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="images/still.jpg" alt="jeans">
+                        <button class="add-to-cart-btn"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-details">
+                        <h4 class="product-name">jeans</h4>
+                        <p class="product-category">Men & Women</p>
+                        <p class="product-price">$30.00</p>
+                    </div>
+                </div>
+                    <!--مثال 6-->
+                <div class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="images/download (7).jpg" alt="formal suit">
+                        <button class="add-to-cart-btn"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-details">
+                        <h4 class="product-name">formal suit</h4>
+                        <p class="product-category">Men & Women</p>
+                        <p class="product-price">$70.00</p>
+                    </div>
+                </div>
+
+            </div>
+            <div class="pagination">
+                <a href="#" class="page-number active">1</a>
+                <a href="#" class="page-number">2</a>
+                <a href="#" class="page-number">3</a>
+                <a href="product.html" class="page-number">Next &rarr;</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!--footer-->
+    <footer class="footer-main">
+        <div class="footer-content">
+            <p>&copy; 2026 Cladding Store. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

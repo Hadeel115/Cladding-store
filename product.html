@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="stylesheet/style.css">
+    <title>Cladding | Product Detail</title>
+</head>
+<body>
+    <!--navbar-->
+        <nav class="navbar">
+            <div class="logo">
+              <a href="index.html">
+                <i class="fa-solid fa-shirt logo-icon">Cladding</i>
+              </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+               <li class="dropdown">
+        <a href="shop.html" class="dropdown-toggle">Shopping <i class="fa-solid fa-chevron-down"></i></a>
+        <ul class="dropdown-menu">
+            <li><a href="shop.html?cat=men">Men's Fashion</a></li>
+            <li><a href="shop.html?cat=women">Women's Fashion</a></li>
+            <li><a href="shop.html?cat=kids">Kids' Wear</a></li>
+        </ul>
+    </li>
+                <li><a href="product.html">Products</a></li>
+                <li><a href="about.html">About Us</a></li>
+                 <li class="cart-li">
+            <a href="#" class="cart-icon-link">
+                <i class="fa-solid fa-bag-shopping"></i> 
+                <span class="cart-count">0</span>
+            </a>
+        </li>
+            </ul>
+        </nav>
+
+    <!-- الحاوية الرئيسية-->
+    <main class="product-detail-container">
+        
+        <div class="animated-title-wrapper">
+            <h1 class="animated-title">Interactive Product View</h1>
+            <p>Hover over the card to reveal options, sizes, and colors.</p>
+        </div>
+         <div class="products-flip-grid">
+        <div class="flip-card-container">
+            <!--الصورة الاولى-->
+            <div class="flip-card-inner">
+                <!--front-->
+                <div class="flip-card-front">
+                    <img src="images/Die ultimativen Lederjacken Must-Haves für jeden Kleiderschrank.jpg" alt="Classic Leather Jacket">
+                    <div class="front-badge">Classic Leather Jacket</div>
+                </div>
+                <!-- back -->
+                <div class="flip-card-back">
+                    <h2 class="back-product-name">Classic Leather Jacket</h2>
+                    <p class="back-product-price">$120.00</p>
+                    <p class="back-product-desc">Made from the finest leather with an artistic touch in the design.</p>
+                    <div class="options-group">
+                        <h5>Available Colors</h5>
+                        <div class="color-picker">
+                            <span class="color-dot" style="background-color: #5e3f1f;" title="brown"></span>
+                            <span class="color-dot" style="background-color: #000000;" title="black"></span>
+                            <span class="color-dot" style="background-color: #100c74;" title="navy blue"></span>
+                        </div>
+                    </div>
+                    <div class="options-group">
+                        <h5>Select Size</h5>
+                        <div class="size-selector">
+                            <span class="size-box">S</span>
+                            <span class="size-box">M</span>
+                            <span class="size-box">L</span>
+                            <span class="size-box">XL</span>
+                        </div>
+                    </div>
+                    <div class="back-actions">
+                        <button class="buy-now-btn"><i class="fa-solid fa-basket-shopping"></i> Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--الصورة التانية-->
+         <div class="flip-card-container">
+            <div class="flip-card-inner">
+                <!--front-->
+                <div class="flip-card-front">
+                    <img src="images/White Summer Dress Outfit with Strappy Sandals.jpg" alt="Elegant Summer Dress">
+                    <div class="front-badge">Elegant Summer Dress</div>
+                </div>
+                <!-- back -->
+                <div class="flip-card-back">
+                    <h2 class="back-product-name">Elegant Summer Dress</h2>
+                    <p class="back-product-price">$85.00</p>
+                    <p class="back-product-desc">We use the highest quality fabrics, as well as those that are breathable to suit hot weather, and we haven't forgotten the feminine touch in the design.</p>
+                    <div class="options-group">
+                        <h5>Available Colors</h5>
+                        <div class="color-picker">
+                            <span class="color-dot" style="background-color: #ffe600;" title="yellow"></span>
+                            <span class="color-dot" style="background-color: #64adee;" title="baby blue"></span>
+                            <span class="color-dot" style="background-color: #cb54d1;" title="pink"></span>
+                        </div>
+                    </div>
+                    <div class="options-group">
+                        <h5>Select Size</h5>
+                        <div class="size-selector">
+                            <span class="size-box">S</span>
+                            <span class="size-box">M</span>
+                            <span class="size-box">L</span>
+                            <span class="size-box">XL</span>
+                        </div>
+                    </div>
+                    <div class="back-actions">
+                        <button class="buy-now-btn"><i class="fa-solid fa-basket-shopping"></i> Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--الصورة التالتة-->
+        <div class="flip-card-container">
+            <div class="flip-card-inner">
+                <!--front-->
+                <div class="flip-card-front">
+                    <img src="images/Urban Denim Kids Dungaree.jpg" alt="Kids Denim Overalls">
+                    <div class="front-badge">Kids Denim Overalls</div>
+                </div>
+                <!-- back -->
+                <div class="flip-card-back">
+                    <h2 class="back-product-name">Kids Denim Overalls</h2>
+                    <p class="back-product-price">$45.00</p>
+                    <p class="back-product-desc">Made to suit all children's ages and parents' tastes, with a touch that reveals your child's innocence.</p>
+                    <div class="options-group">
+                        <h5>Available Colors</h5>
+                        <div class="color-picker">
+                            <span class="color-dot" style="background-color: #021c8d;" title="blue"></span>
+                            <span class="color-dot" style="background-color: #68c594;" title="baby green"></span>
+                            <span class="color-dot" style="background-color: #b87fbb;" title="baby pink"></span>
+                        </div>
+                    </div>
+                    <div class="options-group">
+                        <h5>Select Size</h5>
+                        <div class="size-selector">
+                            <span class="size-box">2-3</span>
+                            <span class="size-box">4-5</span>
+                            <span class="size-box">6-7</span>
+                            <span class="size-box">8-9</span>
+                        </div>
+                    </div>
+                    <div class="back-actions">
+                        <button class="buy-now-btn"><i class="fa-solid fa-basket-shopping"></i> Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--الصورة الرابعة-->
+        <div class="flip-card-container">
+            <div class="flip-card-inner">
+                <!--front-->
+                <div class="flip-card-front">
+                    <img src="images/4 piezas_Set Sudaderas con capucha de manga larga de ajuste regular y unicolor con bolsillos para___.jpg" alt="Minimalist Cozy Hoodie">
+                    <div class="front-badge">Minimalist Cozy Hoodie</div>
+                </div>
+                <!-- back -->
+                <div class="flip-card-back">
+                    <h2 class="back-product-name">Minimalist Cozy Hoodie</h2>
+                    <p class="back-product-price">$65.00</p>
+                    <p class="back-product-desc">Designed to suit the tastes of young people and teenagers, and to be comfortable and practical.</p>
+                    <div class="options-group">
+                        <h5>Available Colors</h5>
+                        <div class="color-picker">
+                            <span class="color-dot" style="background-color: #620505;" title="dark red"></span>
+                            <span class="color-dot" style="background-color: #575a59;" title="gray"></span>
+                            <span class="color-dot" style="background-color: #000000;" title="black"></span>
+                        </div>
+                    </div>
+                    <div class="options-group">
+                        <h5>Select Size</h5>
+                        <div class="size-selector">
+                            <span class="size-box">S</span>
+                            <span class="size-box">M</span>
+                            <span class="size-box">L</span>
+                            <span class="size-box">XL</span>
+                        </div>
+                    </div>
+                    <div class="back-actions">
+                        <button class="buy-now-btn"><i class="fa-solid fa-basket-shopping"></i> Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--الصورة الخامسة-->
+         <div class="flip-card-container">
+            <div class="flip-card-inner">
+                <!--front-->
+                <div class="flip-card-front">
+                    <img src="images/Ultimate Casual Guide_ How to Style Jeans for Any Occasion.jpg" alt="jeans">
+                    <div class="front-badge">jeans</div>
+                </div>
+                <!-- back -->
+                <div class="flip-card-back">
+                    <h2 class="back-product-name">jeans</h2>
+                    <p class="back-product-price">$30.00</p>
+                    <p class="back-product-desc">These jeans are designed in two styles for women and men, in addition to offering ideal denim quality.</p>
+                    <div class="options-group">
+                        <h5>Available Colors</h5>
+                        <div class="color-picker">
+                            <span class="color-dot" style="background-color: #02043e;" title="Dirty"></span>
+                            <span class="color-dot" style="background-color: #0f578a;" title="light jeans"></span>
+                            <span class="color-dot" style="background-color: #000000;" title="black"></span>
+                        </div>
+                    </div>
+                    <div class="options-group">
+                        <h5>Select Size</h5>
+                        <div class="size-selector">
+                            <span class="size-box">S</span>
+                            <span class="size-box">M</span>
+                            <span class="size-box">L</span>
+                            <span class="size-box">XL</span>
+                        </div>
+                    </div>
+                    <div class="back-actions">
+                        <button class="buy-now-btn"><i class="fa-solid fa-basket-shopping"></i> Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--الصورة السادسة-->
+        <div class="flip-card-container">
+            <div class="flip-card-inner">
+                <!--front-->
+                <div class="flip-card-front">
+                    <img src="images/Business Formal Style With Abbey White Color.jpg" alt="formal suit">
+                    <div class="front-badge">formal suit</div>
+                </div>
+                <!-- back -->
+                <div class="flip-card-back">
+                    <h2 class="back-product-name">formal suit</h2>
+                    <p class="back-product-price">$70.00</p>
+                    <p class="back-product-desc">Designed to suit businessmen and women and lovers of formal wear</p>
+                    <div class="options-group">
+                        <h5>Available Colors</h5>
+                        <div class="color-picker">
+                            <span class="color-dot" style="background-color: #9898a1;" title="gray"></span>
+                            <span class="color-dot" style="background-color: #dcceb2;" title="off White"></span>
+                            <span class="color-dot" style="background-color: #000000;" title="black"></span>
+                        </div>
+                    </div>
+                    <div class="options-group">
+                        <h5>Select Size</h5>
+                        <div class="size-selector">
+                            <span class="size-box">S</span>
+                            <span class="size-box">M</span>
+                            <span class="size-box">L</span>
+                            <span class="size-box">XL</span>
+                        </div>
+                    </div>
+                    <div class="back-actions">
+                        <button class="buy-now-btn"><i class="fa-solid fa-basket-shopping"></i> Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+     </div>
+    </main>
+
+    <!--footer-->
+    <footer class="footer-main">
+        <div class="footer-content">
+            <p>&copy; 2026 Cladding Store. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
